@@ -1,11 +1,13 @@
 Welcome to the ide.ncku wiki! 初始文件日期：2017.09.27
 
-此repo為國立成功大學工業設計系官方網頁維護手冊，網站使用成大計中之託管服務，後台為[epage](http://web.cc.ncku.edu.tw/files/14-1006-57477,r33-1.php)服務。
+此repo為國立成功大學工業設計系官方網頁維護手冊，網站使用成大計中之託管服務，後台為[epage](http://web.cc.ncku.edu.tw/files/14-1006-57477,r33-1.php)服務。網頁維護成員/工作人員，請到成大計中網頁，詳讀使用手冊。
+
+此版本網站由研究生ikea協助建立，有任何問題請在此repo留言，或是email: jellynina@gmail.com，信件主旨請表明 *成大工設網站議題*
 
 # 網站頁面架構
 
 - 首頁
-- 系所成員 : codepen
+- 系所成員
 - 系上課程
 - 學生實習工廠
 - 最新消息
@@ -16,3 +18,28 @@ Welcome to the ide.ncku wiki! 初始文件日期：2017.09.27
 - Header
 - Footer
 - Banners
+
+***
+
+# Road Map 清單
+
+
+## Wiki 建立維護手冊事項
+
+- [x] 網站基本資訊之靜態頁面處理
+- [] 現有頁面清單
+- [] 現有頁面模組程式碼以及使用方式
+
+
+
+
+
+## 網站待處理項目
+
+- [] 首頁底部資訊模組規劃
+
+
+## 營運計畫項目
+
+- [] 網站試營運 [首頁](http://bg004.web.ncku.edu.tw/bin/home.php)
+- [] 跟主任要維護小夥伴
