@@ -7,7 +7,7 @@ Welcome to the ide.ncku wiki! 初始文件日期：2017.09.27
 # 網站頁面架構
 
 - 首頁
-- 系所成員
+- 系所成員 ：維護[說明](https://github.com/jellynina/ide.ncku/wiki/系上成員列表與頁面-新增一位成員)
 - 系上課程
 - 學生實習工廠
 - 最新消息
