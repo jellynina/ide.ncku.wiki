@@ -1,4 +1,4 @@
-請先閱讀Codepen自定義html css模組使用說明。
+請先閱讀Codepen自定義html css模組使用[說明](_自定義模組說明.md)。
 
 Codepen: [link](https://codepen.io/jellynina/pen/KvqJrJ)
 
@@ -33,3 +33,10 @@ Codepen: [link](https://codepen.io/jellynina/pen/KvqJrJ)
 ```
 
 ## 新增Menu項目
+若需要新增Menu連結，在`<ul class="menu-list">`後面插入`<li>`項目即可
+
+```html
+<li><a href="連結URL">項目顯示名稱</a></li>
+```
+
+若是屬於外部連結（如：經培網站），則務必加上`target="_blank"`。
