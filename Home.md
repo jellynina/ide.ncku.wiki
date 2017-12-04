@@ -65,6 +65,6 @@ Welcome to the ide.ncku wiki! 初始文件日期：2017.09.27
 * 系主任：何俊亨 主持
 * 陳郁雯：yuwen912@hotmail.com.tw
 * 盧相如：lu30226@gmail.com
-* 琳璐
+* 盧琳璐
 
 
