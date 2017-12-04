@@ -59,3 +59,12 @@ Welcome to the ide.ncku wiki! 初始文件日期：2017.09.27
 * 陳昱嘉
 * 張淳翔
 * 黃靖元
+
+
+### 2017 下半年
+* 系主任：何俊亨 主持
+* 陳郁雯：yuwen912@hotmail.com.tw
+* 盧相如：lu30226@gmail.com
+* 琳璐
+
+
